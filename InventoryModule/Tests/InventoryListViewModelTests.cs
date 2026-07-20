@@ -1,5 +1,5 @@
+using InventoryModule.interfaces;
 using InventoryModule.Models;
-using InventoryModule.Services;
 using InventoryModule.ViewModels;
 using Moq;
 using Xunit;

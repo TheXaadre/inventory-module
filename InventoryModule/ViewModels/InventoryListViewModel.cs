@@ -1,7 +1,7 @@
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
+using InventoryModule.interfaces;
 using InventoryModule.Models;
-using InventoryModule.Services;
 using System.Collections.ObjectModel;
 
 namespace InventoryModule.ViewModels
@@ -52,7 +52,7 @@ namespace InventoryModule.ViewModels
             if (item is null) return;
 
             // Passing the ItemId as a route parameter — the detail page
-            // re-fetches or receives the item via query property (see AppShell routing).
+            // re-fetches or receives the item via query property .
             await Shell.Current.GoToAsync($"{nameof(Views.InventoryDetailPage)}?ItemId={item.ItemId}");
         }
     }

@@ -1,6 +1,6 @@
 using InventoryModule.Models;
 
-namespace InventoryModule.Services
+namespace InventoryModule.interfaces
 {
     /// <summary>
     /// Abstraction over the inventory API. ViewModels depend on this interface,

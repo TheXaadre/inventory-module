@@ -4,10 +4,8 @@ using InventoryModule.Models;
 namespace InventoryModule.Services
 {
     /// <summary>
-    /// In-memory mock implementation, used since the test explicitly says
+    /// In-memory mock implementation
     /// "DB implementation is not required — mock or in-memory representation is fine".
-    /// Swappable with the real InventoryApiService via DI with zero changes
-    /// to ViewModels — that's the whole point of coding against the interface.
     /// </summary>
     public class MockInventoryApiService : IInventoryApiService
     {

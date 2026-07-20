@@ -1,7 +1,7 @@
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
+using InventoryModule.interfaces;
 using InventoryModule.Models;
-using InventoryModule.Services;
 
 namespace InventoryModule.ViewModels
 {
@@ -32,7 +32,7 @@ namespace InventoryModule.ViewModels
 
         partial void OnItemIdChanged(int value)
         {
-            // Triggered automatically by Shell when the query property is set.
+            // 
             _ = LoadItemAsync(value);
         }
 

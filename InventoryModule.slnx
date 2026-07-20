@@ -1,3 +1,8 @@
 <Solution>
-  <Project Path="InventoryModule/InventoryModule.csproj" />
+  <Folder Name="/Éléments de solution/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="InventoryModule/InventoryModule.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
 </Solution>

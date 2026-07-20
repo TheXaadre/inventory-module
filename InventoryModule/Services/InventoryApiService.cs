@@ -6,8 +6,6 @@ namespace InventoryModule.Services
 {
     /// <summary>
     /// Real implementation, talking to the REST API via a typed HttpClient
-    /// (registered through AddHttpClient in MauiProgram.cs, so BaseAddress
-    /// and any auth headers are configured in one place).
     /// </summary>
     public class InventoryApiService : IInventoryApiService
     {
