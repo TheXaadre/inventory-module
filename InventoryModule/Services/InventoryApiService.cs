@@ -1,3 +1,4 @@
+using InventoryModule.interfaces;
 using InventoryModule.Models;
 using System.Net.Http.Json;
 
